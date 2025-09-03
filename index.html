@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Descubre El Salvador</title>
+    <style>
+        /* Estilos generales */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(to bottom, #f5f7fa, #e4e7eb);
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        header, section, footer {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            padding: 25px;
+            margin-bottom: 25px;
+            transition: transform 0.3s ease;
+        }
+        
+        header:hover, section:hover {
+            transform: translateY(-5px);
+        }
+        
+        h1, h2, h3 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            text-align: center;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 15px;
+            margin-bottom: 25px;
+            color: #0051a2; /* Azul de bandera de El Salvador */
+        }
+        
+        h2 {
+            font-size: 1.9rem;
+            color: #007749; /* Verde de bandera de El Salvador */
+            padding-bottom: 10px;
+            border-bottom: 2px solid #eee;
+            margin-bottom: 20px;
+        }
+        
+        h3 {
+            font-size: 1.4rem;
+            color: #2c3e50;
+        }
+        
+        ul {
+            list-style: none;
+        }
+        
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 20px;
+        }
+        
+        .card {
+            background: #f8f9fa;
+            border-radius: 10px;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid #e0e0e0;
+        }
+        
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 20px rgba(0,0,0,0.15);
+        }
+        
+        figure {
+            margin: 0;
+            position: relative;
+        }
+        
+        img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            display: block;
+        }
+        
+        figcaption {
+            background: #0051a2;
+            color: white;
+            text-align: center;
+            padding: 12px;
+            font-weight: 600;
+        }
+        
+        .card-content {
+            padding: 20px;
+        }
+        
+        .card-content p {
+            margin-top: 10px;
+            color: #555;
+        }
+        
+        .recommendations {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 25px;
+        }
+        
+        .recommendation-card {
+            background: #e8f4fc;
+            border-left: 5px solid #0051a2;
+            padding: 20px;
+            border-radius: 8px;
+            transition: transform 0.3s ease;
+        }
+        
+        .recommendation-card:hover {
+            transform: scale(1.02);
+        }
+        
+        .links-list {
+            columns: 2;
+            column-gap: 40px;
+        }
+        
+        .links-list li {
+            margin-bottom: 15px;
+            break-inside: avoid;
+        }
+        
+        a {
+            color: #0051a2;
+            text-decoration: none;
+            transition: all 0.2s;
+            display: block;
+            padding: 10px 15px;
+            border-radius: 6px;
+            background: #f0f8ff;
+            border: 1px solid #d1e7fe;
+        }
+        
+        a:hover {
+            color: #ffffff;
+            background: #007749;
+            transform: translateX(5px);
+        }
+        
+        footer {
+            text-align: center;
+            background: #2c3e50;
+            color: white;
+            padding: 25px;
+            margin-top: 40px;
+            border-radius: 12px;
+        }
+        
+        .salvador-flag {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            background: linear-gradient(to bottom, #0051a2 33%, white 33%, white 66%, #007749 66%);
+            margin: 0 5px;
+            border: 1px solid #ccc;
+            vertical-align: middle;
+        }
+        
+        @media (max-width: 768px) {
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+            
+            .links-list {
+                columns: 1;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            h2 {
+                font-size: 1.6rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <header>
+        <h1>Descubre El Salvador <span class="salvador-flag"></span></h1>
+        <p>Conoce los destinos más impresionantes del Pulga de Centroamérica. Playas, volcanes, pueblos coloridos y una cultura vibrante te esperan.</p>
+    </header>
+
+    <!-- Sección Playas -->
+    <section id="playas">
+        <h2>Playas</h2>
+        <ul class="gallery">
+            <li class="card">
+                <article>
+                    <figure>
+                        <img src="https://th.bing.com/th/id/R.a8e954d5d40337de93efc5f0b71478b7?rik=fexroV4Bi3pTyQ&riu=http%3a%2f%2f1.bp.blogspot.com%2f_aNZXiK2ab8w%2fTP9-wbFYclI%2fAAAAAAAAAqs%2fcKNAqAUWLUU%2fs1600%2fplaya%2bel%2btunco.jpg&ehk=Dy9upzdd3L8WiS81p132iGuHRK0sdC%2fZhs%2bQUEA%2f2fY%3d&risl=&pid=ImgRaw&r=0" alt="Playa El Tunco con formaciones rocosas">
+                        <figcaption>El Tunco, La Libertad</figcaption>
+                    </figure>
+                    <div class="card-content">
+                        <h3>Playa El Tunco</h3>
+                        <p>Famosa por su piedra con forma de tunco (cerdo) y sus excelentes olas para surf. Centro de vida nocturna con restaurantes y bares.</p>
+                    </div>
+                </article>
+            </li>
+            <li class="card">
+                <article>
+                    <figure>
+                        <img src="https://elsalvadorinfo.net/wp-content/uploads/2020/08/el-cuco-beach-el-salvador.jpg" alt="Playa El Cuco con palmeras">
+                        <figcaption>El Cuco, San Miguel</figcaption>
+                    </figure>
+                    <div class="card-content">
+                        <h3>Playa El Cuco</h3>
+                        <p>Extensa playa de arena volcánica con aguas tranquilas ideal para nadar y disfrutar del sol. Famosa por sus deliciosos mariscos.</p>
+                    </div>
+                </article>
+            </li>
+            <li class="card">
+                <article>
+                    <figure>
+                        <img src="https://tse2.mm.bing.net/th/id/OIP.cnf8eEU7zY6DqDzwx5O7OAHaE8?r=0&cb=thfvnext&rs=1&pid=ImgDetMain&o=7&rm=" alt="Playa Los Cóbanos con arrecifes">
+                        <figcaption>Los Cóbanos, Sonsonate</figcaption>
+                    </figure>
+                    <div class="card-content">
+                        <h3>Playa Los Cóbanos</h3>
+                        <p>Único destino con arrecifes rocosos ideal para buceo y snorkel. Aquí se pueden observar diversas especies marinas y barcos hundidos.</p>
+                    </div>
+                </article>
+            </li>
+        </ul>
+    </section>
+
+    <!-- Sección Volcanes -->
+    <section id="volcanes">
+        <h2>Volcanes</h2>
+        <ul class="gallery">
+            <li class="card">
+                <article>
+                    <figure>
+                        <img src="https://elsalvador.travel/system/wp-content/uploads/2020/01/volcan-ilamatepeque-scaled.jpg" alt="Volcán de Santa Ana con cráter">
+                        <figcaption>Volcán de Santa Ana</figcaption>
+                    </figure>
+                    <div class="card-content">
+                        <h3>Volcán de Santa Ana (Ilamatepec)</h3>
+                        <p>El volcán más alto de El Salvador con 2,381 msnm. Su cráter alberga una laguna turquesa sulfurosa. La caminata ofrece vistas espectaculares.</p>
+                    </div>
+                </article>
+            </li>
+            <li class="card">
+                <article>
+                    <figure>
+                        <img src="https://tse2.mm.bing.net/th/id/OIP.BXVdNcfjsLs3SQYTWrI1gQHaE3?r=0&cb=thfvnext&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Volcán de Izalco con forma cónica">
+                        <figcaption>Volcán de Izalco</figcaption>
+                    </figure>
+                    <div class="card-content">
+                        <h3>Volcán de Izalco</h3>
+                        <p>Conocido como el "Faro del Pacífico" por sus erupciones constantes que guiaban a los barcos. Su forma cónica perfecta lo hace único.</p>
+                    </div>
+                </article>
+            </li>
+            <li class="card">
+                <article>
+                    <figure>
+                        <img src="https://th.bing.com/th/id/R.55194b882b1ce545763b9d986d50c1c9?rik=shFd8gF40ktwjA&pid=ImgRaw&r=0" alt="Volcán de San Salvador con ciudad al fondo">
+                        <figcaption>Volcán de San Salvador (Quezaltepec)</figcaption>
+                    </figure>
+                    <div class="card-content">
+                        <h3>Volcán de San Salvador</h3>
+                        <p>Dominando el paisaje de la capital, este volcán tiene el cráter El Boquerón con 1.5 km de diámetro y 558 m de profundidad.</p>
+                    </div>
+                </article>
+            </li>
+        </ul>
+    </section>
+
+    <!-- Sección Pueblos -->
+    <section id="pueblos">
+        <h2>Pueblos Vivos</h2>
+        <ul class="gallery">
+            <li class="card">
+                <article>
+                    <figure>
+                        <img src="https://thfvnext.bing.com/th/id/OIP.4udmhDmjVjzRbgAFAqRmvAHaEK?w=333&h=187&c=7&r=0&o=7&cb=thfvnext&pid=1.7&rm=3" alt="Calles empedradas de Suchitoto">
+                        <figcaption>Suchitoto, Cuscatlán</figcaption>
+                    </figure>
+                    <div class="card-content">
+                        <h3>Suchitoto</h3>
+                        <p>Conocida como la "Ciudad de los Pájaros y las Flores", conserva arquitectura colonial, calles empedradas y una vibrante vida cultural.</p>
+                    </div>
+                </article>
+            </li>
+            <li class="card">
+                <article>
+                    <figure>
+                         <img src="https://thfvnext.bing.com/th/id/OIP.uesJoBuNPD-x9HKcCTgbHwHaDt?w=320&h=174&c=7&r=0&o=7&cb=thfvnext&pid=1.7&rm=3" alt="Volcán de San Salvador con ciudad al fondo">
+                    </figure>
+                    <div class="card-content">
+                        <h3>Juayúa</h3>
+                        <p>Famosa por su festival gastronómico los fines de semana. Rodeada de cafetales y cascadas en la Ruta de las Flores.</p>
+                    </div>
+                </article>
+            </li>
+            <li class="card">
+                <article>
+                    <figure>
+                        <img src="https://th.bing.com/th/id/R.55194b882b1ce545763b9d986d50c1c9?rik=shFd8gF40ktwjA&pid=ImgRaw&r=0" alt="Volcán de San Salvador con ciudad al fondo">
+                        <figcaption>Volcán de San Salvador (Quezaltepec)</figcaption>
+                    </figure>
+                    <div class="card-content">
+                        <h3>Concepción de Ataco</h3>
+                        <p>Pueblo conocido por sus coloridas calles, murales artísticos y artesanías. Ofrece miradores con vistas espectaculares a las montañas.</p>
+                    </div>
+                </article>
+            </li>
+        </ul>
+    </section>
+
+    <!-- Sección Recomendaciones -->
+    <section id="recomendaciones">
+        <h2>Recomendaciones para Visitantes</h2>
+        <ul class="recommendations">
+            <li>
+                <article class="recommendation-card">
+                    <h3>Mejor época para visitar</h3>
+                    <p>La temporada seca (de noviembre a abril) es ideal para visitar El Salvador, con días soleados y temperaturas agradables. Evita septiembre y octubre que son los meses más lluviosos.</p>
+                </article>
+            </li>
+            <li>
+                <article class="recommendation-card">
+                    <h3>Transporte y movilidad</h3>
+                    <p>Para distancias cortas usa ridesharing o taxis. Para explorar el país, alquilar un auto es la mejor opción. Los buses son económicos pero pueden ser lentos.</p>
+                </article>
+            </li>
+            <li>
+                <article class="recommendation-card">
+                    <h3>Gastronomía imperdible</h3>
+                    <p>No dejes de probar las pupusas (tortillas rellenas), yuca frita con chicharrón, mariscos frescos y los deliciosos postres como nuegados de yuca o atol de elote.</p>
+                </article>
+            </li>
+        </ul>
+    </section>
+
+    <!-- Sección Enlaces -->
+    <section id="enlaces">
+        <h2>Enlaces de interés</h2>
+        <ul class="links-list">
+            <li><a href="#">CORSATUR - Turismo oficial de El Salvador</a></li>
+            <li><a href="#">Rutas turísticas recomendadas</a></li>
+            <li><a href="#">Alojamiento - Hoteles y hostales</a></li>
+            <li><a href="#">Transporte - Cómo moverse por el país</a></li>
+            <li><a href="#">Gastronomía salvadoreña</a></li>
+            <li><a href="#">Festivales y eventos culturales</a></li>
+            <li><a href="#">Requisitos de entrada para turistas</a></li>
+            <li><a href="#">Clima y pronóstico por regiones</a></li>
+        </ul>
+    </section>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>Todos los derechos reservados © 2025 | El Salvador, Centroamérica</p>
+    </footer>
+</body>
+</html>
